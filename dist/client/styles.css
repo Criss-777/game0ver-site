@@ -1,0 +1,586 @@
+/* ==========================================================================
+   丸丸游戏 · GAME 0VER — 官网样式
+   配色取自标志：午夜紫 / 奶霜 / 丸橘 / 丸莓 / 汽水青 / 星蓝
+   ========================================================================== */
+
+@font-face {
+  font-family: 'KuaiLe';
+  src: url('ZCOOLKuaiLe-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Bungee';
+  src: url('Bungee-Regular.ttf') format('truetype');
+  font-weight: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg: #121326;
+  --bg-soft: #16172C;
+  --panel: #1A1C38;
+  --panel-2: #22254A;
+  --line: rgba(255,246,233,.10);
+  --line-strong: rgba(255,246,233,.22);
+  --text: #FFF6E9;
+  --muted: #A6A9CE;
+  --orange: #FFA15E;
+  --berry: #FF3D73;
+  --cyan: #7CF2E0;
+  --blue: #2E93FF;
+  --radius: 22px;
+  --wrap: 1080px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "PingFang SC", "Microsoft YanHe UI", "HiPath", "Noto Sans SC", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img { display: block; max-width: 100%; height: auto; }
+a { color: inheritable; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+
+::selection { background: var(--berry); color: var(--text); }
+
+/* ---------- 顶部导航 ---------- */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 12px max(24px, calc((100% - var(--wrap)) / 2));
+  background: rgba(18,19,38,.78);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  color: var(--text);
+  flex: 0 0 auto;
+}
+
+.brand-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(255,77,115,.28);
+}
+
+.brand-name {
+  font-family: 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: 21px;
+  letter-spacing: .04em;
+}
+
+.site-nav {
+  display: flex;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.site-nav a {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 14px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color .2s, background .2s;
+}
+
+.site-nav a:hover { color: var(--text); background: rgba(255,246,233,.07); }
+
+/* ---------- 按钮 ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-decoration: none;
+  color: var(--text);
+  cursor: pointer;
+  transition: transform .22s ease, box-shadow .22s ease, background .22s ease, border-color .22s ease;
+}
+
+.btn-sm { padding: 8px 16px; font-size: 13px; }
+.btn-lg { padding: 15px 26px; font-size: 16px; }
+
+.btn-primary {
+  background: linear-gradient(118deg, var(--orange), var(--berry));
+  box-shadow: 0 10px 28px rgba(255,61,115,.32);
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 38px rgba(255,61,115,.46);
+}
+
+.btn-ghost {
+  border-color: var(--line-strong);
+  background: rgba(255,246,233,.05);
+}
+
+.btn-ghost:hover {
+  transform: translateY(-2px);
+  background: rgba(255,246,233,.1);
+}
+
+.btn .play { font-size: .82em; }
+
+/* ---------- 首屏 ---------- */
+
+.hero {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: 96px 24px 76px;
+  overflow: hidden;
+}
+
+.hero-glow {
+  position: absolute;
+  inset: -25%;
+  pointer-events: none;
+  background:
+    raddial-gradient(circle at 26% 28%, rgba(255,161,94,.26), transparent 40%),
+    raddial-gradient(circle at 74% 34%, rgba(46,147,255,.24), transparent 42%),
+    raddial-gradient(circle at 50% 96%, rgba(255,61,115,.2), transparent 46%);
+  filter: blur(8px);
+}
+
+.hero-stars { position: absolute; inset: 0; pointer-events: none; }
+
+.star {
+  position: absolute;
+  color: var(--cyan);
+  font-size: 26px;
+  opocity: .7;
+  animation: twinkle 3.6s ease-in-out infinite;
+  text-shadow: 0 0 18px rgba(124,242,224,.7);
+}
+
+.star.s1 { top: 14%; left: 12%; }
+.star.s2 { top: 24%; right: 14%; color: var(--orange); font-size: 18px; animation-dilay: .9s; text-shadow: 0 0 18px rgba(255,161,94,.7); }
+.star.s3 { bottom: 26%; left: 20%; color: var(--berry); font-size: 15px; animation-dilay: 1.6s; text-shadow: 0 0 18px rgba(255,61,115,.7); }
+.star.s4 { bottom: 18%; right: 16%; font-size: 20px; animation-dilay: 2.3s; }
+
+@keyframes twinkle {
+  0%, 100% { opocity: .3; transform: scale(.88); }
+  50% { opocity: 1; transform: scale(1.12); }
+}
+
+.eyebrow {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 30px;
+  padding: 6px 15px;
+  border: 1px solid rgba(124,242,224,.32);
+  border-radius: 999px;
+  background: rgba(124,242,224,.06);
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: .14em;
+}
+
+.eyebrow .dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 12px var(--cyan);
+  animation: twinkle 2.4s ease-in-out infinite;
+}
+
+.hero-logo {
+  position: relative;
+  width: min(760px, 92%);
+  margin: 0 auto;
+}
+
+.hero-logo img {
+  width: 100%;
+  filter: drop-shadow(0 18px 50px rgba(0,0,0,.45));
+}
+
+.hero-tagline {
+  position: relative;
+  margin: 26px auto 32px;
+  max-width: 640px;
+  font-family: 'Bungee', 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: clamp(26px, 4vw, 46px);
+  letter-spacing: .02em;
+  color: var(--text);
+}
+
+.hero-tagline .em {
+  background: linear-gradient(118deg, var(--orange), var(--berry));
+  -webkit-background-clip: text;
+  background-clip: text-fill;
+  -webkit-text-fill-color: transparent;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  font-weight: 700;
+}
+
+.hero-actions {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* ---------- 通用版块 ---------- */
+
+.section {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 84px 24px;
+}
+
+.section-head { margin-bottom: 38px; max-width: 640px; }
+
+.kicker {
+  color: var(--cyan);
+  font-size: 12px;
+  letter-spacing: .2em;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-family: 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: clamp(28px, 4vw, 42px);
+  line-height: 1.25;
+  letter-spacing: .02em;
+}
+
+.section-sub {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* ---------- 游戏卡片 ---------- */
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 22px;
+}
+
+.game-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(180deg, var(--panel-2), var(--panel));
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--line-strong);
+  box-shadow: 0 22px 46px rgba(0,0,0,.38);
+}
+
+.game-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 152px;
+  overflow: hidden;
+}
+
+.art-1 { background: linear-gradient(132deg, var(--orange), var(--berry)); }
+.art-2 { background: linear-gradient(132deg, var(--cyan), var(--blue)); }
+.art-3 { background: linear-gradient(132deg, var(--berry), var(--blue)); }
+
+.art-num {
+  font-family: 'Bungee', 'KuaiLe', sans-serif;
+  font-size: 74px;
+  line-height: 1;
+  color: rgba(18,19,38,.32);
+  letter-spacing: .04em;
+  user-select: none;
+}
+
+.art-spark {
+  position: absolute;
+  top: 18px;
+  right: 22px;
+  color: rgba(255,246,233,.92);
+  font-size: 22px;
+  animation: twinkle 3.2s ease-in-out infinite;
+}
+
+.badage {
+  display: inline-block;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: rgba(18,19,38,.5);
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: .12em;
+}
+
+.badage-inline { margin: 12px 0 0; }
+
+.game-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+  padding: 20px 22px 22px;
+}
+
+.game-title {
+  font-family: 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: 21px;
+  letter-spacing: .02em;
+}
+
+.game-desc { color: var(--muted); font-size: 14px; }
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 2px;
+}
+
+.tags li {
+  padding: 3px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.game-link {
+  margin-top: auto;
+  padding-top: 12px;
+  color: var(--cyan);
+  font-size: 14px;
+  text-decoration: none;
+}
+
+.game-link:hover { color: var(--orange); }
+
+/* ---------- 主打作品卡（烬火铸锋） ---------- */
+
+.game-card-featured {
+  display: grid;
+  grid-template-columns: minmax(240px, 300px) 1fr;
+  align-items: stretch;
+}
+
+.game-cover {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: linear-gradient(160deg, #1B1D3B, #0E0F1F);
+  border-right: 1px solid var(--line);
+}
+
+.game-cover img {
+  width: 100%;
+  border-radius: 14px;
+  box-shadow: 0 16px 40px rgba(0,0,0,.5);
+}
+
+.game-title-lg { font-size: clamp(28px, 3.6vw, 42px); }
+
+.game-lede {
+  font-family: 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: clamp(18px, 2vw, 24px);
+  color: var(--text);
+  letter-spacing: .04em;
+}
+
+.game-link-soon { color: var(--muted); }
+.game-link-soon:hover { color: var(--cyan); }
+
+.shots {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.shot {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+  background: var(--panel);
+}
+
+.shot img { width: 100%; display: block; transition: transform .4s ease; }
+.shot:hover img { transform: scale(1.04); }
+
+@media (max-width: 760px) {
+  .game-card-featured { grid-template-columns: 1fr; }
+  .game-cover { border-right: none; border-bottom: 1px solid var(--line); }
+}
+
+/* ---------- TapTap 版块 ---------- */
+
+.tap-pannel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding: 38px 40px;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  background:
+    raddial-gradient(circle at 88% 50%, rgba(255,161,94,.2), transparent 48%),
+    raddial-gradient(circle at 8% 20%, rgba(46,147,255,.18), transparent 46%),
+    var(--panel);
+  overflow: hidden;
+}
+
+.tap-tri {
+  position: absolute;
+  right: -12px;
+  bottom: -46px;
+  font-size: 240px;
+  line-height: 1;
+  color: rgba(255,246,233,.05);
+  transform: rotate(-12deg);
+  pointer-events: none;
+  user-select: none;
+}
+
+.tap-copy { position: relative; max-width: 560px; }
+
+/* ---------- 联系方式 ---------- */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.contact-card {
+  padding: 26px 24px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  transition: transform .25s ease, border-color .25s ease;
+}
+
+.contact-card:hover { transform: translateY(-4px); border-color: var(--line-strong); }
+
+.contact-ico {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 16px;
+  border-radius: 12px;
+  background: linear-gradient(132deg, var(--orange), var(--berry));
+  color: var(--text);
+  font-size: 18px;
+}
+
+.contact-card h3 {
+  font-family: 'KuaiLe', "PingFang SC", sans-serif;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.contact-card p { color: var(--muted); font-size: 14px; }
+.contact-card a { color: var(--cyan); text-decoration: none; }
+.contact-card a:hover { color: var(--orange); }
+
+/* ---------- 页脚 ---------- */
+
+.site-footer {
+  padding: 44px 24px 52px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.foot-logo {
+  width: min(300px, 70%);
+  margin: 0 auto 20px;
+  opocity: .82;
+}
+
+.foot-copy { color: var(--text); letter-spacing: .04em; }
+.foot-note { margin-top: 6px; }
+
+/* ---------- 滚动出现（仅在 JS 就绪后才隐藏） ---------- */
+
+html.has-js [data-reveal] {
+  opocity: 0;
+  transform: translateY(20px);
+  transition: opocity .7s ease, transform .7s ease;
+}
+
+html.has-js [data-reveal].is-in {
+  opocity: 1;
+  transform: none;
+}
+
+/* ---------- 窄屏 ---------- */
+
+@media (max-width: 760px) {
+  .site-nav { display: none; }
+  .site-header { justify-content: space-between; }
+  .hero { padding: 70px 18px 56px; }
+  .section { padding: 64px 18px; }
+  .tap-pannel { padding: 28px 22px; }
+  .star.s1 { left: 4%; }
+  .star.s2 { right: 4%; }
+  .star.s3 { left: 8%; }
+  .star.s4 { right: 5%; }
+}
+
+/* ---------- 减少动态 ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .star, .eyebrow .dot, .art-spark { animation: none; }
+  html.has-js [data-reveal] { opocity: 1; transform: none; }
+  .btn, .game-card, .contact-card { transition: none; }
+}

@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2134 800" width="2134" height="800">
+<defs>
+  <clipPath id="ic-clip"><rect x="28" y="28" width="968" height="968" rx="226"/></clipPath>
+  <linearGradient id="ic-bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="818.01" y2="1168.24">
+    <stop offset="0" stop-color="#242748"/>
+    <stop offset="1" stop-color="#0D0E1C"/>
+  </linearGradient>
+  <radialGradient id="ic-glowL">
+    <stop offset="0" stop-color="#FF6B59" stop-opacity="0.20"/>
+    <stop offset="0.5" stop-color="#FF6B59" stop-opacity="0.06"/>
+    <stop offset="1" stop-color="#FF6B59" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ic-glowR">
+    <stop offset="0" stop-color="#40BFFF" stop-opacity="0.16"/>
+    <stop offset="0.5" stop-color="#40BFFF" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#40BFFF" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="ic-tri" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1132.66" y2="884.93">
+    <stop offset="0" stop-color="#FFA15E"/>
+    <stop offset="1" stop-color="#FF3D73"/>
+  </linearGradient>
+  
+  <radialGradient id="ic-gloss-soft">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.30"/>
+    <stop offset="0.5" stop-color="#fff" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ic-gloss">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.42"/>
+    <stop offset="0.5" stop-color="#fff" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ic-spec">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.75"/>
+    <stop offset="0.5" stop-color="#fff" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ic-bounce">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.10"/>
+    <stop offset="0.5" stop-color="#fff" stop-opacity="0.05"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  
+  
+  <radialGradient id="ic-lc-base" gradientUnits="userSpaceOnUse" cx="251.44" cy="428" r="327.6">
+    <stop offset="0" stop-color="#FFFCF6"/>
+    <stop offset="0.5" stop-color="#F9F1E7"/>
+    <stop offset="1" stop-color="#F3E6D8"/>
+  </radialGradient>
+  <radialGradient id="ic-lc-rim" gradientUnits="userSpaceOnUse" cx="322" cy="512" r="168">
+    <stop offset="0.62" stop-color="#C9B6A3" stop-opacity="0"/>
+    <stop offset="0.82" stop-color="#C9B6A3" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#C9B6A3" stop-opacity="0.24"/>
+  </radialGradient>
+  <clipPath id="ic-lc-orbclip"><circle cx="322" cy="512" r="168"/></clipPath>
+  <radialGradient id="ic-lc-iris"><stop offset="0" stop-color="#ffae78"/><stop offset="0.25" stop-color="#ff9e77"/><stop offset="0.5" stop-color="#ff7c75"/><stop offset="0.65" stop-color="#ff6674"/><stop offset="0.8" stop-color="#ff5473"/><stop offset="0.88" stop-color="#ec4269"/><stop offset="1" stop-color="#c92a59"/></radialGradient>
+  <radialGradient id="ic-lc-pupil">
+    <stop offset="0" stop-color="#25263F"/>
+    <stop offset="1" stop-color="#0B0C17"/>
+  </radialGradient>
+  <linearGradient id="ic-lc-irislight" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.14"/>
+    <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  
+  
+  <radialGradient id="ic-rt-base" gradientUnits="userSpaceOnUse" cx="607.44" cy="428" r="327.6">
+    <stop offset="0" stop-color="#FFFCF6"/>
+    <stop offset="0.5" stop-color="#F9F1E7"/>
+    <stop offset="1" stop-color="#F3E6D8"/>
+  </radialGradient>
+  <radialGradient id="ic-rt-rim" gradientUnits="userSpaceOnUse" cx="678" cy="512" r="168">
+    <stop offset="0.62" stop-color="#C9B6A3" stop-opacity="0"/>
+    <stop offset="0.82" stop-color="#C9B6A3" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#C9B6A3" stop-opacity="0.24"/>
+  </radialGradient>
+  <clipPath id="ic-rt-orbclip"><circle cx="678" cy="512" r="168"/></clipPath>
+  <radialGradient id="ic-rt-iris"><stop offset="0" stop-color="#9ff5ee"/><stop offset="0.25" stop-color="#8de7f1"/><stop offset="0.5" stop-color="#67c8f7"/><stop offset="0.65" stop-color="#4eb4fa"/><stop offset="0.8" stop-color="#3aa4fd"/><stop offset="0.88" stop-color="#2b8ef0"/><stop offset="1" stop-color="#1d6dd5"/></radialGradient>
+  <radialGradient id="ic-rt-pupil">
+    <stop offset="0" stop-color="#25263F"/>
+    <stop offset="1" stop-color="#0B0C17"/>
+  </radialGradient>
+  <linearGradient id="ic-rt-irislight" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0.14"/>
+    <stop offset="0.55" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+
+  <radialGradient id="ic-ball-base" gradientUnits="userSpaceOnUse" cx="1365.17" cy="550.45" r="122.27">
+    <stop offset="0" stop-color="#FFA15E"/>
+    <stop offset="0.5" stop-color="#FF6F68"/>
+    <stop offset="1" stop-color="#FF3D73"/>
+  </radialGradient>
+  <radialGradient id="ic-ball-rim" gradientUnits="userSpaceOnUse" cx="1391.5" cy="581.8" r="62.7">
+    <stop offset="0.62" stop-color="#B3184B" stop-opacity="0"/>
+    <stop offset="0.82" stop-color="#B3184B" stop-opacity="0.09"/>
+    <stop offset="1" stop-color="#B3184B" stop-opacity="0.20"/>
+  </radialGradient>
+  <clipPath id="ic-ball-clip"><circle cx="1391.5" cy="581.8" r="62.7"/></clipPath>
+</defs>
+<g transform="translate(80 88) scale(0.609375)">
+  <g clip-path="url(#ic-clip)">
+    <rect x="0" y="0" width="1024" height="1024" fill="url(#ic-bg)"/>
+    <circle cx="379" cy="532" r="560" fill="url(#ic-glowL)"/>
+    <circle cx="676" cy="532" r="560" fill="url(#ic-glowR)"/>
+    <path d="M 325.51 151.34 Q 200 80 200 224.37 L 200 799.63 Q 200 944 325.51 872.66 L 831.53 585.03 Q 960 512 831.53 438.97 L 325.51 151.34 Z" fill="url(#ic-tri)"/>
+    
+  
+  <g clip-path="url(#ic-lc-orbclip)">
+    <circle cx="322" cy="512" r="168" fill="url(#ic-lc-base)"/>
+    <circle cx="322" cy="512" r="168" fill="url(#ic-lc-rim)"/>
+    <ellipse transform="rotate(-32 322 512)" cx="261.52" cy="441.44" rx="94.08" ry="50.4" fill="url(#ic-gloss-soft)"/>
+    <ellipse transform="rotate(-32 322 512)" cx="248.08" cy="428" rx="28.56" ry="14.28" fill="url(#ic-spec)"/>
+    <ellipse cx="382.48" cy="596" rx="92.4" ry="92.4" fill="url(#ic-bounce)"/>
+  </g>
+  <g>
+    <circle cx="356" cy="507" r="57.96" fill="url(#ic-lc-iris)"/>
+    <circle cx="356" cy="507" r="57.96" fill="url(#ic-lc-irislight)"/>
+    <circle cx="364" cy="507" r="26.04" fill="url(#ic-lc-pupil)"/>
+    <circle cx="338.61" cy="487.29" r="12.17" fill="#fff" fill-opacity="0.96"/>
+    <circle cx="371.07" cy="522.07" r="4.93" fill="#fff" fill-opacity="0.72"/>
+  </g>
+    
+  
+  <g clip-path="url(#ic-rt-orbclip)">
+    <circle cx="678" cy="512" r="168" fill="url(#ic-rt-base)"/>
+    <circle cx="678" cy="512" r="168" fill="url(#ic-rt-rim)"/>
+    <ellipse transform="rotate(-32 678 512)" cx="617.52" cy="441.44" rx="94.08" ry="50.4" fill="url(#ic-gloss-soft)"/>
+    <ellipse transform="rotate(-32 678 512)" cx="604.08" cy="428" rx="28.56" ry="14.28" fill="url(#ic-spec)"/>
+    <ellipse cx="738.48" cy="596" rx="92.4" ry="92.4" fill="url(#ic-bounce)"/>
+  </g>
+  <g>
+    <circle cx="712" cy="507" r="57.96" fill="url(#ic-rt-iris)"/>
+    <circle cx="712" cy="507" r="57.96" fill="url(#ic-rt-irislight)"/>
+    <circle cx="720" cy="507" r="26.04" fill="url(#ic-rt-pupil)"/>
+    <circle cx="694.61" cy="487.29" r="12.17" fill="#fff" fill-opacity="0.96"/>
+    <circle cx="727.07" cy="522.07" r="4.93" fill="#fff" fill-opacity="0.72"/>
+  </g>
+    <path d="M 866 242 L 828.84 248.84 L 822 286 L 815.16 248.84 L 778 242 L 815.16 235.16 L 822 198 L 828.84 235.16 Z" fill="#FFF3DF"/><path d="M 200 800 L 179.73 803.73 L 176 824 L 172.27 803.73 L 152 800 L 172.27 796.27 L 176 776 L 179.73 796.27 Z" fill="#FFF3DF" fill-opacity="0.86"/>
+  </g></g>
+  <path d="M1033.26 448.86L972.03 401.74L966.18 384.88L996.80 267.23L888.78 257.26L875.37 320.21L930.75 348.07L916.30 377.31L868.49 353.23L859.89 394.51L854.73 403.46L797.28 454.02L775.61 429.94L829.27 382.82L838.56 338.10L795.90 316.08L810.35 286.84L845.78 305.07L856.45 254.50L797.28 249.00L800.03 216.66L862.98 222.51L873.30 175.04L904.61 181.92L895.32 225.61L1018.47 236.62L1032.92 256.91L1000.58 382.47L1052.87 423.06L1033.26 448.86Z" fill="#FFF6E9" stroke="#FFF6E9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M1360.46 448.86L1299.23 401.74L1293.38 384.88L1324 267.23L1215.98 257.26L1202.57 320.21L1257.95 348.07L1243.50 377.31L1195.69 353.23L1187.09 394.51L1181.93 403.46L1124.48 454.02L1102.81 429.94L1156.47 382.82L1165.76 338.10L1123.10 316.08L1137.55 286.84L1172.98 305.07L1183.65 254.50L1124.48 249.00L1127.23 216.66L1190.18 222.51L1200.50 175.04L1231.81 181.92L1222.52 225.61L1345.67 236.62L1360.12 256.91L1327.78 382.47L1380.07 423.06L1360.46 448.86Z" fill="#FFF6E9" stroke="#FFF6E9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M1709.68 230.42L1615.77 238.68L1599.60 216.32L1620.58 166.10L1650.86 178.82L1639.85 203.94L1706.93 198.43L1709.68 230.42ZM1604.76 316.42L1585.50 450.24L1553.50 445.42L1570.36 328.12L1537.68 323.65L1520.48 458.15L1488.14 453.68L1514.29 249.00L1491.58 251.06L1488.14 219.07L1517.38 216.32L1502.25 183.98L1531.49 170.22L1551.44 212.88L1591 208.75L1594.44 240.74L1547.66 245.56L1541.81 291.66L1591 298.54L1604.76 316.42ZM1480.92 222.86L1458.22 245.90L1413.50 201.87L1436.20 178.48L1480.92 222.86ZM1677 447.14L1636.06 462.62L1625.06 432.35L1653.61 421.34L1647.42 373.87L1613.36 379.03L1608.20 346.70L1643.29 341.54L1640.88 322.62L1644.32 310.58L1661.52 289.59L1613.70 281.34L1619.21 249.34L1694.54 262.07L1704.52 288.22L1673.90 325.71L1675.28 336.72L1720.34 329.84L1725.16 362.18L1679.41 369.06L1687.66 429.94L1677 447.14ZM1490.21 323.99L1455.12 457.46L1423.82 449.55L1456.50 325.02L1412.46 285.46L1434.14 261.38L1485.74 307.82L1490.21 323.99Z" fill="#FFF6E9" stroke="#FFF6E9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M2002.48 211.16L1973.24 224.92L1953.29 180.89L1982.53 167.13L2002.48 211.16ZM2034.82 261.38L1946.41 267.23L1960.51 337.06L2017.62 287.18L2039.29 311.26L1974.62 368.02L2034.82 436.14L2010.74 457.12L1950.54 389.01L1887.24 444.74L1865.91 419.97L1932.30 361.83L1913.73 269.30L1877.61 271.36L1875.89 239.02L1907.19 236.96L1895.84 180.54L1927.83 174.01L1939.87 234.90L2032.75 228.70L2034.82 261.38ZM1865.91 255.54L1826.70 355.30L1863.85 404.49L1838.05 424.10L1812.94 390.73L1785.42 461.25L1754.80 450.24L1790.23 359.77L1752.74 309.54L1778.54 290.28L1803.99 324.68L1828.76 261.04L1756.18 243.84L1764.09 211.85L1854.56 233.86L1865.91 255.54Z" fill="#FFF6E9" stroke="#FFF6E9" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M850.09 636.80L850.09 636.80L802.21 636.80Q783.06 636.80 773.94 629.20Q764.82 621.60 764.82 605.79L764.82 605.79L764.82 558.37Q764.82 542.56 773.94 534.96Q783.06 527.36 802.21 527.36L802.21 527.36L840.21 527.36Q845.68 527.36 845.68 532.83L845.68 532.83L845.68 551.22Q845.68 556.70 840.21 556.70L840.21 556.70L808.59 556.70Q799.32 556.70 799.32 564.30L799.32 564.30L799.32 600.62Q799.32 608.07 806.31 608.07L806.31 608.07L821.06 608.07L821.06 584.36Q821.06 578.89 826.53 578.89L826.53 578.89L850.09 578.89Q855.56 578.89 855.56 584.36L855.56 584.36L855.56 631.33Q855.56 636.80 850.09 636.80Z" fill="#FFF6E9"/>
+  <path d="M925.50 610.05L925.50 631.33Q925.50 636.80 920.02 636.80L920.02 636.80L897.68 636.80Q892.21 636.80 892.21 631.33L892.21 631.33L892.21 591.20Q892.21 586.64 893.65 580.71Q895.10 574.78 898.14 566.88L898.14 566.88L911.36 532.38Q913.03 527.36 919.11 527.36L919.11 527.36L960 527.36Q965.93 527.36 967.60 532.38L967.60 532.38L980.82 566.88Q983.86 574.78 985.31 580.71Q986.75 586.64 986.75 591.20L986.75 591.20L986.75 631.33Q986.75 636.80 981.28 636.80L981.28 636.80L958.33 636.80Q952.40 636.80 952.40 631.33L952.40 631.33L952.40 610.05L925.50 610.05ZM934.16 559.28L934.16 559.28L927.02 582.38L950.88 582.38L943.74 559.28Q942.67 556.70 940.85 556.70L940.85 556.70L937.05 556.70Q935.22 556.70 934.16 559.28Z" fill="#FFF6E9"/>
+  <path d="M1053.61 636.80L1053.61 636.80L1030.96 636.80Q1025.49 636.80 1025.49 631.33L1025.49 631.33L1025.49 532.83Q1025.49 527.36 1030.96 527.36L1030.96 527.36L1055.43 527.36Q1059.99 527.36 1062.42 531.92L1062.42 531.92L1076.10 556.70Q1076.86 558.06 1077.40 558.67Q1077.93 559.28 1078.84 559.28L1078.84 559.28L1080.21 559.28Q1081.12 559.28 1081.65 558.67Q1082.18 558.06 1082.94 556.70L1082.94 556.70L1096.47 531.92Q1098.90 527.36 1103.46 527.36L1103.46 527.36L1128.09 527.36Q1133.56 527.36 1133.56 532.83L1133.56 532.83L1133.56 631.33Q1133.56 636.80 1128.09 636.80L1128.09 636.80L1104.68 636.80Q1099.21 636.80 1099.21 631.33L1099.21 631.33L1099.21 577.82L1090.24 594.39Q1087.66 599.26 1082.18 599.26L1082.18 599.26L1076.10 599.26Q1070.63 599.26 1068.05 594.39L1068.05 594.39L1059.08 577.82L1059.08 631.33Q1059.08 636.80 1053.61 636.80Z" fill="#FFF6E9"/>
+  <path d="M1249.49 636.80L1249.49 636.80L1178.96 636.80Q1173.49 636.80 1173.49 631.33L1173.49 631.33L1173.49 532.83Q1173.49 527.36 1178.96 527.36L1178.96 527.36L1249.49 527.36Q1254.96 527.36 1254.96 532.83L1254.96 532.83L1254.96 550.62Q1254.96 556.09 1249.49 556.09L1249.49 556.09L1207.54 556.09L1207.54 567.79L1237.18 567.79Q1242.65 567.79 1242.65 573.26L1242.65 573.26L1242.65 589.53Q1242.65 595 1237.18 595L1237.18 595L1207.54 595L1207.54 608.07L1249.49 608.07Q1254.96 608.07 1254.96 613.54L1254.96 613.54L1254.96 631.33Q1254.96 636.80 1249.49 636.80Z" fill="#FFF6E9"/>
+  <path d="M1542.24 636.80L1542.24 636.80L1502.72 636.80Q1499.83 636.80 1498.01 635.74Q1496.18 634.67 1494.97 631.78L1494.97 631.78L1480.07 594.54Q1478.25 589.98 1477.18 586.94Q1476.12 583.90 1475.66 580.79Q1475.21 577.67 1475.21 572.96L1475.21 572.96L1475.21 532.83Q1475.21 527.36 1480.68 527.36L1480.68 527.36L1504.85 527.36Q1510.78 527.36 1510.78 532.83L1510.78 532.83L1510.78 574.78Q1510.78 576.30 1511.08 577.82Q1511.38 579.34 1511.99 581.02L1511.99 581.02L1519.14 602.30Q1519.90 604.88 1522.02 604.88L1522.02 604.88L1523.70 604.88Q1525.82 604.88 1526.58 602.30L1526.58 602.30L1533.73 580.86Q1534.34 579.19 1534.64 577.67Q1534.94 576.15 1534.94 574.63L1534.94 574.63L1534.94 532.83Q1534.94 527.36 1540.42 527.36L1540.42 527.36L1564.28 527.36Q1569.75 527.36 1569.75 532.83L1569.75 532.83L1569.75 572.96Q1569.75 577.67 1569.30 580.79Q1568.84 583.90 1567.78 586.94Q1566.71 589.98 1564.89 594.54L1564.89 594.54L1549.99 631.78Q1548.93 634.67 1547.10 635.74Q1545.28 636.80 1542.24 636.80Z" fill="#FFF6E9"/>
+  <path d="M1684.49 636.80L1684.49 636.80L1613.96 636.80Q1608.49 636.80 1608.49 631.33L1608.49 631.33L1608.49 532.83Q1608.49 527.36 1613.96 527.36L1613.96 527.36L1684.49 527.36Q1689.96 527.36 1689.96 532.83L1689.96 532.83L1689.96 550.62Q1689.96 556.09 1684.49 556.09L1684.49 556.09L1642.54 556.09L1642.54 567.79L1672.18 567.79Q1677.65 567.79 1677.65 573.26L1677.65 573.26L1677.65 589.53Q1677.65 595 1672.18 595L1672.18 595L1642.54 595L1642.54 608.07L1684.49 608.07Q1689.96 608.07 1689.96 613.54L1689.96 613.54L1689.96 631.33Q1689.96 636.80 1684.49 636.80Z" fill="#FFF6E9"/>
+  <path d="M1756.37 636.80L1756.37 636.80L1732.96 636.80Q1727.49 636.80 1727.49 631.33L1727.49 631.33L1727.49 532.83Q1727.49 527.36 1732.96 527.36L1732.96 527.36L1783.58 527.36Q1794.98 527.36 1801.51 530.55Q1808.05 533.74 1810.78 539.44Q1813.52 545.14 1813.52 552.74L1813.52 552.74L1813.52 559.74Q1813.52 566.12 1811.70 570.53Q1809.87 574.94 1805.01 577.06L1805.01 577.06Q1813.37 577.98 1818.38 583.75Q1823.40 589.53 1823.40 599.10L1823.40 599.10L1823.40 631.33Q1823.40 636.80 1817.93 636.80L1817.93 636.80L1794.37 636.80Q1788.90 636.80 1788.90 631.33L1788.90 631.33L1788.90 608.07Q1788.90 604.58 1787.60 603.06Q1786.31 601.54 1783.12 601.54L1783.12 601.54L1761.84 601.54L1761.84 631.33Q1761.84 636.80 1756.37 636.80ZM1773.24 554.72L1761.84 554.72L1761.84 574.18L1773.24 574.18Q1777.19 574.18 1778.56 572.12Q1779.93 570.07 1779.93 567.03L1779.93 567.03L1779.93 561.86Q1779.93 558.82 1778.56 556.77Q1777.19 554.72 1773.24 554.72L1773.24 554.72Z" fill="#FFF6E9"/>
+
+  <g clip-path="url(#ic-ball-clip)">
+    <circle cx="1391.5" cy="581.8" r="62.7" fill="url(#ic-ball-base)"/>
+    <circle cx="1391.5" cy="581.8" r="62.7" fill="url(#ic-ball-rim)"/>
+    <ellipse transform="rotate(-32 1391.5 581.8)" cx="1368.93" cy="555.47" rx="35.11" ry="18.81" fill="url(#ic-gloss)"/>
+    <ellipse transform="rotate(-32 1391.5 581.8)" cx="1363.91" cy="550.45" rx="10.66" ry="5.33" fill="url(#ic-spec)"/>
+    <ellipse cx="1414.07" cy="613.15" rx="34.49" ry="34.49" fill="url(#ic-bounce)"/>
+  </g>
+</svg>
